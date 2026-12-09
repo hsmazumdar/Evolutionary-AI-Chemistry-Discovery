@@ -1,0 +1,22 @@
+R1.3 completeness (FINAL) 2026-11-27 15:05 IST
+split v17 MD5 fc625d164240f1fd93b13a135a4352e2
+expected 800 = 80 systems x 5 splits x 2 nets; ok 800; missing 0; bad 0
+
+ok jobs by assigned host:
+assigned_host
+i7win10     140
+i7win11b    140
+i9          460
+vivo         60
+
+expected by host:
+assigned_host
+i7win10     140
+i7win11b    140
+i9          460
+vivo         60
+
+not ok (system split net host status note):
+
+copies of assigned jobs found at NON-assigned hosts (ignored, never merged): 10
+summarize.py exit code 0

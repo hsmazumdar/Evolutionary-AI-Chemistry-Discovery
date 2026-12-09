@@ -1,0 +1,104 @@
+R2 SMOKE all NP 3
+pool formulas 34618 elements 85 arity Counter({3: 18846, 4: 9404, 2: 6368})
+check evo B-Co-Nd-O max|diff| (cols w/o NaN) 4.440892098500626e-16 NaN cols in V06 0
+check magpie B-Co-Nd-O max|diff| 4.547473508864641e-13 NaN cols in V06 0
+check evo B-Fe-O-Sm max|diff| (cols w/o NaN) 4.440892098500626e-16 NaN cols in V06 0
+check magpie B-Fe-O-Sm max|diff| 4.547473508864641e-13 NaN cols in V06 0
+tune-grid jobs to run 32
+done tune__g0__B-Fe-O-Sm__SynthNN-style__H128 2
+[tune-grid] 1/32 tune__g0__B-Fe-O-Sm__SynthNN-style__H128 rows=1 t=2s
+done tune__g0__H-O-Ti-V__SynthNN-style__H128 0
+[tune-grid] 2/32 tune__g0__H-O-Ti-V__SynthNN-style__H128 rows=1 t=2s
+done tune__g0__H-O-Ti-V__Roost-style__H128 27
+[tune-grid] 3/32 tune__g0__H-O-Ti-V__Roost-style__H128 rows=1 t=27s
+done tune__g0__B-Fe-O-Sm__Roost-style__H128 29
+[tune-grid] 4/32 tune__g0__B-Fe-O-Sm__Roost-style__H128 rows=1 t=29s
+done tune__g0__B-Fe-O-Sm__SynthNN-style__default 1
+[tune-grid] 5/32 tune__g0__B-Fe-O-Sm__SynthNN-style__default rows=3 t=30s
+done tune__g0__B-Fe-O-Sm__Roost-style__default 10
+[tune-grid] 6/32 tune__g0__B-Fe-O-Sm__Roost-style__default rows=3 t=37s
+done tune__g0__H-O-Ti-V__Roost-style__default 9
+[tune-grid] 7/32 tune__g0__H-O-Ti-V__Roost-style__default rows=3 t=46s
+done tune__g0__H-O-Ti-V__SynthNN-style__default 1
+[tune-grid] 8/32 tune__g0__H-O-Ti-V__SynthNN-style__default rows=3 t=47s
+done tune__g0__B-Fe-O-Sm__Magpie-GB PU 56
+[tune-grid] 9/32 tune__g0__B-Fe-O-Sm__Magpie-GB PU rows=2 t=104s
+done tune__g0__B-Fe-O-Sm__Roost-style__H64 8
+[tune-grid] 10/32 tune__g0__B-Fe-O-Sm__Roost-style__H64 rows=1 t=112s
+done tune__g0__B-Fe-O-Sm__Roost-style__lr0.001 3
+[tune-grid] 11/32 tune__g0__B-Fe-O-Sm__Roost-style__lr0.001 rows=1 t=115s
+done tune__g0__B-Fe-O-Sm__Roost-style__lr0.01 3
+[tune-grid] 12/32 tune__g0__B-Fe-O-Sm__Roost-style__lr0.01 rows=1 t=118s
+done tune__g0__B-Fe-O-Sm__Roost-style__ratio1 2
+[tune-grid] 13/32 tune__g0__B-Fe-O-Sm__Roost-style__ratio1 rows=1 t=120s
+done tune__g0__B-Fe-O-Sm__Roost-style__ratio20 7
+[tune-grid] 14/32 tune__g0__B-Fe-O-Sm__Roost-style__ratio20 rows=1 t=127s
+done tune__g0__B-Fe-O-Sm__SynthNN-style__H256 2
+[tune-grid] 15/32 tune__g0__B-Fe-O-Sm__SynthNN-style__H256 rows=1 t=129s
+done tune__g0__B-Fe-O-Sm__SynthNN-style__lr0.001 0
+[tune-grid] 16/32 tune__g0__B-Fe-O-Sm__SynthNN-style__lr0.001 rows=1 t=129s
+done tune__g0__B-Fe-O-Sm__SynthNN-style__lr0.01 0
+[tune-grid] 17/32 tune__g0__B-Fe-O-Sm__SynthNN-style__lr0.01 rows=1 t=130s
+done tune__g0__B-Fe-O-Sm__SynthNN-style__ratio1 0
+[tune-grid] 18/32 tune__g0__B-Fe-O-Sm__SynthNN-style__ratio1 rows=1 t=130s
+done tune__g0__B-Fe-O-Sm__SynthNN-style__ratio20 1
+[tune-grid] 19/32 tune__g0__B-Fe-O-Sm__SynthNN-style__ratio20 rows=1 t=131s
+done tune__g0__H-O-Ti-V__Magpie-GB PU 55
+[tune-grid] 20/32 tune__g0__H-O-Ti-V__Magpie-GB PU rows=2 t=186s
+done tune__g0__H-O-Ti-V__Roost-style__H64 7
+[tune-grid] 21/32 tune__g0__H-O-Ti-V__Roost-style__H64 rows=1 t=193s
+done tune__g0__H-O-Ti-V__Roost-style__lr0.001 3
+[tune-grid] 22/32 tune__g0__H-O-Ti-V__Roost-style__lr0.001 rows=1 t=196s
+done tune__g0__H-O-Ti-V__Roost-style__lr0.01 3
+[tune-grid] 23/32 tune__g0__H-O-Ti-V__Roost-style__lr0.01 rows=1 t=199s
+done tune__g0__H-O-Ti-V__Roost-style__ratio1 2
+[tune-grid] 24/32 tune__g0__H-O-Ti-V__Roost-style__ratio1 rows=1 t=201s
+done tune__g0__B-Fe-O-Sm__PU-RF 205
+[tune-grid] 25/32 tune__g0__B-Fe-O-Sm__PU-RF rows=2 t=208s
+done tune__g0__H-O-Ti-V__SynthNN-style__H256 1
+[tune-grid] 26/32 tune__g0__H-O-Ti-V__SynthNN-style__H256 rows=1 t=208s
+done tune__g0__H-O-Ti-V__SynthNN-style__lr0.001 0
+[tune-grid] 27/32 tune__g0__H-O-Ti-V__SynthNN-style__lr0.001 rows=1 t=209s
+done tune__g0__H-O-Ti-V__SynthNN-style__lr0.01 0
+[tune-grid] 28/32 tune__g0__H-O-Ti-V__SynthNN-style__lr0.01 rows=1 t=209s
+done tune__g0__H-O-Ti-V__SynthNN-style__ratio1 0
+[tune-grid] 29/32 tune__g0__H-O-Ti-V__SynthNN-style__ratio1 rows=1 t=209s
+done tune__g0__H-O-Ti-V__SynthNN-style__ratio20 0
+[tune-grid] 30/32 tune__g0__H-O-Ti-V__SynthNN-style__ratio20 rows=1 t=210s
+done tune__g0__H-O-Ti-V__Roost-style__ratio20 9
+[tune-grid] 31/32 tune__g0__H-O-Ti-V__Roost-style__ratio20 rows=1 t=210s
+done tune__g0__H-O-Ti-V__PU-RF 202
+[tune-grid] 32/32 tune__g0__H-O-Ti-V__PU-RF rows=2 t=231s
+{"0": {"PU-RF": [{"trees": 100, "depth": null}, 0.2655, 0.2655], "Magpie-GB PU": [{"trees": 150, "depth": null}, 0.3667, 0.3667], "Roost-style": [{"H": 32, "lr": 0.003, "ratio": 5, "steps": 1000}, 0.2143, 0.0], "SynthNN-style": [{"H": 256, "lr": 0.003, "ratio": 5, "steps": 250}, 0.0238, 0.0]}}
+tune-combo jobs to run 4
+done tune__g0__B-Fe-O-Sm__SynthNN-style__combo 3
+[tune-combo] 1/4 tune__g0__B-Fe-O-Sm__SynthNN-style__combo rows=1 t=3s
+done tune__g0__H-O-Ti-V__SynthNN-style__combo 1
+[tune-combo] 2/4 tune__g0__H-O-Ti-V__SynthNN-style__combo rows=1 t=4s
+done tune__g0__B-Fe-O-Sm__Roost-style__combo 52
+[tune-combo] 3/4 tune__g0__B-Fe-O-Sm__Roost-style__combo rows=1 t=52s
+done tune__g0__H-O-Ti-V__Roost-style__combo 71
+[tune-combo] 4/4 tune__g0__H-O-Ti-V__Roost-style__combo rows=1 t=71s
+{"0": {"PU-RF": [{"trees": 100, "depth": null}, 0.2655, 0.2655], "Magpie-GB PU": [{"trees": 150, "depth": null}, 0.3667, 0.3667], "Roost-style": [{"H": 32, "lr": 0.003, "ratio": 5, "steps": 1000}, 0.2143, 0.0], "SynthNN-style": [{"H": 256, "lr": 0.001, "ratio": 5, "steps": 500}, 0.0488, 0.0]}}
+test jobs to run 10
+done test__B-Co-Nd-O__A0__Roost-style 12
+[test] 1/10 test__B-Co-Nd-O__A0__Roost-style rows=1 t=12s
+done test__B-Co-Nd-O__A0__SynthNN-style 1
+[test] 2/10 test__B-Co-Nd-O__A0__SynthNN-style rows=1 t=13s
+done test__B-Co-Nd-O__A0__Magpie-GB PU 37
+[test] 3/10 test__B-Co-Nd-O__A0__Magpie-GB PU rows=1 t=37s
+done test__Al-Cu-O-Ti__A0__Magpie-GB PU 35
+[test] 4/10 test__Al-Cu-O-Ti__A0__Magpie-GB PU rows=1 t=73s
+done test__Al-Cu-O-Ti__A0__Roost-style 10
+[test] 5/10 test__Al-Cu-O-Ti__A0__Roost-style rows=1 t=83s
+done test__Al-Cu-O-Ti__A0__SynthNN-style 1
+[test] 6/10 test__Al-Cu-O-Ti__A0__SynthNN-style rows=1 t=84s
+done test__B-Co-Nd-O__A0__templates 0
+[test] 7/10 test__B-Co-Nd-O__A0__templates rows=2 t=84s
+done test__Al-Cu-O-Ti__A0__templates 0
+[test] 8/10 test__Al-Cu-O-Ti__A0__templates rows=2 t=84s
+done test__B-Co-Nd-O__A0__PU-RF 129
+[test] 9/10 test__B-Co-Nd-O__A0__PU-RF rows=1 t=129s
+done test__Al-Cu-O-Ti__A0__PU-RF 127
+[test] 10/10 test__Al-Cu-O-Ti__A0__PU-RF rows=1 t=140s
+runtime_s 445

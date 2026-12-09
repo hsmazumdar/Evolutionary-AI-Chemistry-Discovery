@@ -1,0 +1,153 @@
+R1.3 SMOKE all NP 4 subset ['B-Co-Nd-O', 'B-Fe-O-Sm']
+check jobs to run 10
+[check] 1/10 check__B-Co-Nd-O__A1 rows=2 t=12s
+[check] 2/10 check__B-Co-Nd-O__A2 rows=2 t=12s
+[check] 3/10 check__B-Co-Nd-O__A3 rows=2 t=15s
+[check] 4/10 check__B-Co-Nd-O__A4 rows=2 t=21s
+[check] 5/10 check__B-Fe-O-Sm__A0 rows=2 t=22s
+[check] 6/10 check__B-Fe-O-Sm__A1 rows=2 t=26s
+[check] 7/10 check__B-Co-Nd-O__A0 rows=2 t=28s
+[check] 8/10 check__B-Fe-O-Sm__A2 rows=2 t=36s
+[check] 9/10 check__B-Fe-O-Sm__A3 rows=2 t=41s
+[check] 10/10 check__B-Fe-O-Sm__A4 rows=2 t=50s
+check max absdiff by net: {'Roost-style': 0.0, 'SynthNN-style': 0.0} mean v06 recall {'Roost-style': 0.045, 'SynthNN-style': 0.015000000000000003}
+inner jobs to run 28
+done inner__B-Fe-O-Sm__A0__Roost-style__default 17
+[inner] 1/28 inner__B-Fe-O-Sm__A0__Roost-style__default rows=8 t=17s
+done inner__B-Co-Nd-O__A0__Roost-style__default 21
+[inner] 2/28 inner__B-Co-Nd-O__A0__Roost-style__default rows=8 t=21s
+done inner__B-Co-Nd-O__A0__Roost-style__ratio20 8
+[inner] 3/28 inner__B-Co-Nd-O__A0__Roost-style__ratio20 rows=2 t=25s
+done inner__B-Fe-O-Sm__A0__Roost-style__H128 27
+[inner] 4/28 inner__B-Fe-O-Sm__A0__Roost-style__H128 rows=2 t=27s
+done inner__B-Fe-O-Sm__A0__Roost-style__ratio20 7
+[inner] 5/28 inner__B-Fe-O-Sm__A0__Roost-style__ratio20 rows=2 t=28s
+done inner__B-Co-Nd-O__A0__Roost-style__lr0.001 5
+[inner] 6/28 inner__B-Co-Nd-O__A0__Roost-style__lr0.001 rows=2 t=33s
+done inner__B-Co-Nd-O__A0__Roost-style__H64 12
+[inner] 7/28 inner__B-Co-Nd-O__A0__Roost-style__H64 rows=2 t=38s
+done inner__B-Fe-O-Sm__A0__Roost-style__H64 12
+[inner] 8/28 inner__B-Fe-O-Sm__A0__Roost-style__H64 rows=2 t=38s
+done inner__B-Co-Nd-O__A0__Roost-style__lr0.01 6
+[inner] 9/28 inner__B-Co-Nd-O__A0__Roost-style__lr0.01 rows=2 t=39s
+done inner__B-Co-Nd-O__A0__Roost-style__H128 41
+[inner] 10/28 inner__B-Co-Nd-O__A0__Roost-style__H128 rows=2 t=41s
+done inner__B-Fe-O-Sm__A0__Roost-style__lr0.001 5
+[inner] 11/28 inner__B-Fe-O-Sm__A0__Roost-style__lr0.001 rows=2 t=43s
+done inner__B-Fe-O-Sm__A0__Roost-style__lr0.01 5
+[inner] 12/28 inner__B-Fe-O-Sm__A0__Roost-style__lr0.01 rows=2 t=43s
+done inner__B-Co-Nd-O__A0__Roost-style__ratio1 5
+[inner] 13/28 inner__B-Co-Nd-O__A0__Roost-style__ratio1 rows=2 t=44s
+done inner__B-Co-Nd-O__A0__SynthNN-style__default 2
+[inner] 14/28 inner__B-Co-Nd-O__A0__SynthNN-style__default rows=8 t=45s
+done inner__B-Co-Nd-O__A0__SynthNN-style__ratio20 1
+[inner] 15/28 inner__B-Co-Nd-O__A0__SynthNN-style__ratio20 rows=2 t=45s
+done inner__B-Fe-O-Sm__A0__SynthNN-style__default 2
+[inner] 16/28 inner__B-Fe-O-Sm__A0__SynthNN-style__default rows=8 t=46s
+done inner__B-Fe-O-Sm__A0__Roost-style__ratio1 4
+[inner] 17/28 inner__B-Fe-O-Sm__A0__Roost-style__ratio1 rows=2 t=46s
+done inner__B-Fe-O-Sm__A0__SynthNN-style__ratio20 1
+[inner] 18/28 inner__B-Fe-O-Sm__A0__SynthNN-style__ratio20 rows=2 t=46s
+done inner__B-Co-Nd-O__A0__SynthNN-style__H256 2
+[inner] 19/28 inner__B-Co-Nd-O__A0__SynthNN-style__H256 rows=2 t=47s
+done inner__B-Co-Nd-O__A0__SynthNN-style__H128 1
+[inner] 20/28 inner__B-Co-Nd-O__A0__SynthNN-style__H128 rows=2 t=47s
+done inner__B-Fe-O-Sm__A0__SynthNN-style__H128 1
+[inner] 21/28 inner__B-Fe-O-Sm__A0__SynthNN-style__H128 rows=2 t=47s
+done inner__B-Fe-O-Sm__A0__SynthNN-style__H256 2
+[inner] 22/28 inner__B-Fe-O-Sm__A0__SynthNN-style__H256 rows=2 t=47s
+done inner__B-Co-Nd-O__A0__SynthNN-style__lr0.001 1
+[inner] 23/28 inner__B-Co-Nd-O__A0__SynthNN-style__lr0.001 rows=2 t=47s
+done inner__B-Co-Nd-O__A0__SynthNN-style__lr0.01 1
+[inner] 24/28 inner__B-Co-Nd-O__A0__SynthNN-style__lr0.01 rows=2 t=48s
+done inner__B-Fe-O-Sm__A0__SynthNN-style__lr0.001 1
+[inner] 25/28 inner__B-Fe-O-Sm__A0__SynthNN-style__lr0.001 rows=2 t=48s
+done inner__B-Co-Nd-O__A0__SynthNN-style__ratio1 1
+[inner] 26/28 inner__B-Co-Nd-O__A0__SynthNN-style__ratio1 rows=2 t=48s
+done inner__B-Fe-O-Sm__A0__SynthNN-style__lr0.01 1
+[inner] 27/28 inner__B-Fe-O-Sm__A0__SynthNN-style__lr0.01 rows=2 t=48s
+done inner__B-Fe-O-Sm__A0__SynthNN-style__ratio1 1
+[inner] 28/28 inner__B-Fe-O-Sm__A0__SynthNN-style__ratio1 rows=2 t=48s
+Roost-style combo {'H': 128, 'lr': 0.003, 'ratio': 5, 'steps': 1000} -> train
+SynthNN-style combo {'H': 64, 'lr': 0.003, 'ratio': 5, 'steps': 1000} already evaluated
+combo jobs to run 2
+done inner__B-Fe-O-Sm__A0__Roost-style__combo 139
+[combo] 1/2 inner__B-Fe-O-Sm__A0__Roost-style__combo rows=8 t=139s
+done inner__B-Co-Nd-O__A0__Roost-style__combo 170
+[combo] 2/2 inner__B-Co-Nd-O__A0__Roost-style__combo rows=8 t=170s
+              net factor    H     lr  ratio  steps     score  is_default
+0     Roost-style  steps   32  0.003      5    250  0.022727        True
+1     Roost-style  steps   32  0.003      5    500  0.027778       False
+2     Roost-style  steps   32  0.003      5   1000  0.095960       False
+3     Roost-style      H   64  0.003      5    250  0.050505       False
+4     Roost-style      H  128  0.003      5    250  0.073232       False
+5     Roost-style     lr   32  0.001      5    250  0.000000       False
+6     Roost-style     lr   32  0.010      5    250  0.000000       False
+7     Roost-style  ratio   32  0.003      1    250  0.000000       False
+8     Roost-style  ratio   32  0.003     20    250  0.000000       False
+9     Roost-style  combo  128  0.003      5   1000  0.027778       False
+10  SynthNN-style  steps   64  0.003      5    250  0.000000        True
+11  SynthNN-style  steps   64  0.003      5    500  0.000000       False
+12  SynthNN-style  steps   64  0.003      5   1000  0.027778       False
+13  SynthNN-style      H  128  0.003      5    250  0.000000       False
+14  SynthNN-style      H  256  0.003      5    250  0.000000       False
+15  SynthNN-style     lr   64  0.001      5    250  0.000000       False
+16  SynthNN-style     lr   64  0.010      5    250  0.000000       False
+17  SynthNN-style  ratio   64  0.003      1    250  0.000000       False
+18  SynthNN-style  ratio   64  0.003     20    250  0.000000       False
+{
+ "Roost-style": {
+  "selected": {
+   "H": 32,
+   "lr": 0.003,
+   "ratio": 5,
+   "steps": 1000
+  },
+  "selected_inner": 0.09595959595959595,
+  "default": {
+   "H": 32,
+   "lr": 0.003,
+   "ratio": 5,
+   "steps": 250
+  },
+  "default_inner": 0.022727272727272724,
+  "combo": {
+   "H": 128,
+   "lr": 0.003,
+   "ratio": 5,
+   "steps": 1000
+  }
+ },
+ "SynthNN-style": {
+  "selected": {
+   "H": 64,
+   "lr": 0.003,
+   "ratio": 5,
+   "steps": 1000
+  },
+  "selected_inner": 0.027777777777777776,
+  "default": {
+   "H": 64,
+   "lr": 0.003,
+   "ratio": 5,
+   "steps": 250
+  },
+  "default_inner": 0.0,
+  "combo": {
+   "H": 64,
+   "lr": 0.003,
+   "ratio": 5,
+   "steps": 1000
+  }
+ }
+}
+heldout jobs to run 4
+done heldout__B-Co-Nd-O__A0__SynthNN-style 3
+[heldout] 1/4 heldout__B-Co-Nd-O__A0__SynthNN-style rows=4 t=3s
+done heldout__B-Fe-O-Sm__A0__SynthNN-style 3
+[heldout] 2/4 heldout__B-Fe-O-Sm__A0__SynthNN-style rows=4 t=3s
+done heldout__B-Fe-O-Sm__A0__Roost-style 15
+[heldout] 3/4 heldout__B-Fe-O-Sm__A0__Roost-style rows=4 t=15s
+done heldout__B-Co-Nd-O__A0__Roost-style 25
+[heldout] 4/4 heldout__B-Co-Nd-O__A0__Roost-style rows=4 t=25s
+runtime_s 294

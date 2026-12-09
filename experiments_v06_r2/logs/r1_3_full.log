@@ -1,0 +1,4 @@
+R1.3 FULL all NP 4 subset ['B-Co-Nd-O', 'Al-Cu-O-Ti', 'Mo-Na-O-U', 'Bi-Mo-O-Se', 'Cl-Mo-O-Pr', 'Bi-Mn-O-Sr', 'Mn-O-Pr-Se', 'Ce-O-S-Si', 'Bi-Mg-O-V', 'Ag-I-N-O', 'Cs-O-P-Se', 'Ga-Nd-Ni-Se', 'B-Li-Mn-O', 'Cu-La-S-Sn', 'B-Ca-Ga-O', 'Mo-O-Sb-Sm']
+check jobs to run 0
+check max absdiff by net: {'Roost-style': 0.0, 'SynthNN-style': 0.0} mean v06 recall {'Roost-style': 0.1258613445378151, 'SynthNN-style': 0.10175770308123247}
+inner jobs to run 1116

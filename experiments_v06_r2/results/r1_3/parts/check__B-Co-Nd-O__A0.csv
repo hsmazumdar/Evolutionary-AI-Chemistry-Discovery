@@ -1,0 +1,3 @@
+system,split,net,recall100_recomputed,recall100_v06
+B-Co-Nd-O,A0,Roost-style,0.05,0.05
+B-Co-Nd-O,A0,SynthNN-style,0.0,0.0

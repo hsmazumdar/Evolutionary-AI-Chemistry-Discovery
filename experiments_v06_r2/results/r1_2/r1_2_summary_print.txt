@@ -1,0 +1,74 @@
+n_test                  7085
+n_unseen                 339
+binary                    74
+ternary                  162
+quaternary               103
+n_unseen_strict_pool     339
+systems_with_any          66
+systems_with_ge3          50
+splits_with_any          225
+n_systems                 80
+n_splits                 400
+                                                      method  n_unseen  pooled_recall@100  lo@100  hi@100  pooled_recall@500  lo@500  hi@500  pooled_recall@1000  pooled_recall@500_terquat  pooled_recall@500_bin  persys_mean_recall@500(n>=3)
+                                             B1 Magpie-GB PU       339              0.106   0.067   0.148              0.286   0.220   0.353               0.416                      0.215                  0.541                         0.282
+                                                       PU-RF       339              0.074   0.043   0.107              0.268   0.190   0.347               0.386                      0.181                  0.581                         0.269
+C1 ablation: TPOOL + charge-neutral first [domain knowledge]       339              0.018   0.000   0.047              0.241   0.156   0.327               0.333                      0.309                  0.000                         0.233
+                                           B2 Roost-style PU       339              0.038   0.016   0.066              0.224   0.160   0.292               0.375                      0.147                  0.500                         0.217
+                               BEST-LEARNED (inner-selected)       339              0.062   0.036   0.091              0.218   0.163   0.274               0.345                      0.158                  0.432                         0.200
+                                        SynthNN-style pooled       339              0.018   0.003   0.037              0.109   0.066   0.157               0.168                      0.087                  0.189                         0.103
+                                        template target-only       339              0.000   0.000   0.000              0.021   0.000   0.060               0.058                      0.026                  0.000                         0.012
+                                                      random       339              0.000   0.000   0.000              0.015   0.003   0.030               0.027                      0.019                  0.000                         0.010
+                               B3a BLEND (Magpie-GB + TPOOL)       339              0.000   0.000   0.000              0.000   0.000   0.000               0.000                      0.000                  0.000                         0.000
+                                   B3b BLEND (Roost + TPOOL)       339              0.000   0.000   0.000              0.000   0.000   0.000               0.000                      0.000                  0.000                         0.000
+                                          BLEND (RF + TPOOL)       339              0.000   0.000   0.000              0.000   0.000   0.000               0.000                      0.000                  0.000                         0.000
+                                        TPOOL strict-leakage       339              0.000   0.000   0.000              0.000   0.000   0.000               0.000                      0.000                  0.000                         0.000
+                                                       TPOOL       339              0.000   0.000   0.000              0.000   0.000   0.000               0.000                      0.000                  0.000                         0.000
+                                                                         contrast   k  pooled_diff     lo     hi  sys_wins  sys_losses  sys_ties  p_two_sided_descriptive
+                                                          B1 Magpie-GB PU - TPOOL 100       0.1062 0.0671 0.1475        21           0        45                   0.0000
+                                                          B1 Magpie-GB PU - TPOOL 500       0.2861 0.2204 0.3528        37           0        29                   0.0000
+                                                        B2 Roost-style PU - TPOOL 100       0.0383 0.0159 0.0658         9           0        57                   0.0027
+                                                        B2 Roost-style PU - TPOOL 500       0.2242 0.1604 0.2915        37           0        29                   0.0000
+                                            B3a BLEND (Magpie-GB + TPOOL) - TPOOL 100       0.0000 0.0000 0.0000         0           0        66                      NaN
+                                            B3a BLEND (Magpie-GB + TPOOL) - TPOOL 500       0.0000 0.0000 0.0000         0           0        66                      NaN
+                                                B3b BLEND (Roost + TPOOL) - TPOOL 100       0.0000 0.0000 0.0000         0           0        66                      NaN
+                                                B3b BLEND (Roost + TPOOL) - TPOOL 500       0.0000 0.0000 0.0000         0           0        66                      NaN
+                                            BEST-LEARNED (inner-selected) - TPOOL 100       0.0619 0.0359 0.0912        17           0        49                   0.0000
+                                            BEST-LEARNED (inner-selected) - TPOOL 500       0.2183 0.1632 0.2740        34           0        32                   0.0000
+                                                       BLEND (RF + TPOOL) - TPOOL 100       0.0000 0.0000 0.0000         0           0        66                      NaN
+                                                       BLEND (RF + TPOOL) - TPOOL 500       0.0000 0.0000 0.0000         0           0        66                      NaN
+             C1 ablation: TPOOL + charge-neutral first [domain knowledge] - TPOOL 100       0.0177 0.0000 0.0475         2           0        64                   0.1573
+             C1 ablation: TPOOL + charge-neutral first [domain knowledge] - TPOOL 500       0.2413 0.1559 0.3272        23           0        43                   0.0000
+                                                                    PU-RF - TPOOL 100       0.0737 0.0427 0.1074        17           0        49                   0.0000
+                                                                    PU-RF - TPOOL 500       0.2684 0.1903 0.3471        34           0        32                   0.0000
+                                                     SynthNN-style pooled - TPOOL 100       0.0177 0.0034 0.0368         5           0        61                   0.0254
+                                                     SynthNN-style pooled - TPOOL 500       0.1091 0.0658 0.1572        20           0        46                   0.0000
+                                                     TPOOL strict-leakage - TPOOL 100       0.0000 0.0000 0.0000         0           0        66                      NaN
+                                                     TPOOL strict-leakage - TPOOL 500       0.0000 0.0000 0.0000         0           0        66                      NaN
+                                                                   random - TPOOL 100       0.0000 0.0000 0.0000         0           0        66                      NaN
+                                                                   random - TPOOL 500       0.0147 0.0028 0.0301         4           0        62                   0.0455
+                                                     template target-only - TPOOL 100       0.0000 0.0000 0.0000         0           0        66                      NaN
+                                                     template target-only - TPOOL 500       0.0207 0.0000 0.0604         3           0        63                   0.0833
+                                             B1 Magpie-GB PU - BLEND (RF + TPOOL) 100       0.1062 0.0671 0.1475        21           0        45                   0.0000
+                                             B1 Magpie-GB PU - BLEND (RF + TPOOL) 500       0.2861 0.2204 0.3528        37           0        29                   0.0000
+                                           B2 Roost-style PU - BLEND (RF + TPOOL) 100       0.0383 0.0159 0.0658         9           0        57                   0.0027
+                                           B2 Roost-style PU - BLEND (RF + TPOOL) 500       0.2242 0.1604 0.2915        37           0        29                   0.0000
+                               B3a BLEND (Magpie-GB + TPOOL) - BLEND (RF + TPOOL) 100       0.0000 0.0000 0.0000         0           0        66                      NaN
+                               B3a BLEND (Magpie-GB + TPOOL) - BLEND (RF + TPOOL) 500       0.0000 0.0000 0.0000         0           0        66                      NaN
+                                   B3b BLEND (Roost + TPOOL) - BLEND (RF + TPOOL) 100       0.0000 0.0000 0.0000         0           0        66                      NaN
+                                   B3b BLEND (Roost + TPOOL) - BLEND (RF + TPOOL) 500       0.0000 0.0000 0.0000         0           0        66                      NaN
+                               BEST-LEARNED (inner-selected) - BLEND (RF + TPOOL) 100       0.0619 0.0359 0.0912        17           0        49                   0.0000
+                               BEST-LEARNED (inner-selected) - BLEND (RF + TPOOL) 500       0.2183 0.1632 0.2740        34           0        32                   0.0000
+C1 ablation: TPOOL + charge-neutral first [domain knowledge] - BLEND (RF + TPOOL) 100       0.0177 0.0000 0.0475         2           0        64                   0.1573
+C1 ablation: TPOOL + charge-neutral first [domain knowledge] - BLEND (RF + TPOOL) 500       0.2413 0.1559 0.3272        23           0        43                   0.0000
+                                                       PU-RF - BLEND (RF + TPOOL) 100       0.0737 0.0427 0.1074        17           0        49                   0.0000
+                                                       PU-RF - BLEND (RF + TPOOL) 500       0.2684 0.1903 0.3471        34           0        32                   0.0000
+                                        SynthNN-style pooled - BLEND (RF + TPOOL) 100       0.0177 0.0034 0.0368         5           0        61                   0.0254
+                                        SynthNN-style pooled - BLEND (RF + TPOOL) 500       0.1091 0.0658 0.1572        20           0        46                   0.0000
+                                                       TPOOL - BLEND (RF + TPOOL) 100       0.0000 0.0000 0.0000         0           0        66                      NaN
+                                                       TPOOL - BLEND (RF + TPOOL) 500       0.0000 0.0000 0.0000         0           0        66                      NaN
+                                        TPOOL strict-leakage - BLEND (RF + TPOOL) 100       0.0000 0.0000 0.0000         0           0        66                      NaN
+                                        TPOOL strict-leakage - BLEND (RF + TPOOL) 500       0.0000 0.0000 0.0000         0           0        66                      NaN
+                                                      random - BLEND (RF + TPOOL) 100       0.0000 0.0000 0.0000         0           0        66                      NaN
+                                                      random - BLEND (RF + TPOOL) 500       0.0147 0.0028 0.0301         4           0        62                   0.0455
+                                        template target-only - BLEND (RF + TPOOL) 100       0.0000 0.0000 0.0000         0           0        66                      NaN
+                                        template target-only - BLEND (RF + TPOOL) 500       0.0207 0.0000 0.0604         3           0        63                   0.0833

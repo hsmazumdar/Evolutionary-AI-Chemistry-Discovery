@@ -143,3 +143,9 @@ data/               all input data (see DATA_CREDITS.md)
 results/            tables, figures, knowledge memory from the last run
 ```
 Licence: MIT (code). Data: Materials Project CC-BY-4.0, mendeleev MIT. See `DATA_CREDITS.md`.
+
+## research-v06-r2 (exploratory robustness analyses)
+
+Branch `research-v06-r2` adds the code and outputs of the exploratory analyses run after the V06 confirmatory study
+(chemical validity, globally unseen templates, training sufficiency of the networks, pooled large-data training, the C2
+substitution ablation and exact p-values). See `experiments_v06_r2/README.md` for the map from each script to its table or figure.

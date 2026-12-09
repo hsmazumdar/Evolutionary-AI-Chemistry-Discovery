@@ -1,0 +1,10 @@
+{
+ "check": "Equivalence check vs experiments_v06/results/metrics_e1.csv: 1600 rows (TPOOL, C1 x 80 systems x 5 splits x 2 subsets), max |diff| over ['recall@10', 'recall@100', 'recall@500', 'recall@1000', 'MRR'] = 0.00e+00",
+ "coverage": {
+  "test_positives_reachable_by_substitution_mean": 0.2782220532950022,
+  "reachable_candidates_per_system_median": 147.0,
+  "neutral_candidates_per_system_median": 909.5,
+  "candidates_per_system": 41369,
+  "systems_with_zero_reachable_test": 2
+ }
+}

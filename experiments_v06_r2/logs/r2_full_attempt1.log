@@ -1,0 +1,7 @@
+R2 FULL all NP 7
+pool formulas 34618 elements 85 arity Counter({3: 18846, 4: 9404, 2: 6368})
+check evo B-Co-Nd-O max|diff| (cols w/o NaN) 4.440892098500626e-16 NaN cols in V06 0
+check magpie B-Co-Nd-O max|diff| 4.547473508864641e-13 NaN cols in V06 0
+check evo B-Fe-O-Sm max|diff| (cols w/o NaN) 4.440892098500626e-16 NaN cols in V06 0
+check magpie B-Fe-O-Sm max|diff| 4.547473508864641e-13 NaN cols in V06 0
+tune-grid jobs to run 640

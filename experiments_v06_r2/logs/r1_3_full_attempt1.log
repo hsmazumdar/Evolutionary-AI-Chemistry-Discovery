@@ -1,0 +1,32 @@
+R1.3 FULL all NP 4 subset ['B-Co-Nd-O', 'Al-Cu-O-Ti', 'Mo-Na-O-U', 'Bi-Mo-O-Se', 'Cl-Mo-O-Pr', 'Bi-Mn-O-Sr', 'Mn-O-Pr-Se', 'Ce-O-S-Si', 'Bi-Mg-O-V', 'Ag-I-N-O', 'Cs-O-P-Se', 'Ga-Nd-Ni-Se', 'B-Li-Mn-O', 'Cu-La-S-Sn', 'B-Ca-Ga-O', 'Mo-O-Sb-Sm']
+check jobs to run 20
+[check] 1/20 check__B-Co-Nd-O__A2 rows=2 t=10s
+[check] 2/20 check__B-Co-Nd-O__A1 rows=2 t=10s
+[check] 3/20 check__B-Co-Nd-O__A3 rows=2 t=14s
+[check] 4/20 check__B-Co-Nd-O__A4 rows=2 t=20s
+[check] 5/20 check__B-Fe-O-Sm__A0 rows=2 t=20s
+[check] 6/20 check__B-Fe-O-Sm__A1 rows=2 t=25s
+[check] 7/20 check__B-Co-Nd-O__A0 rows=2 t=26s
+[check] 8/20 check__B-Fe-O-Sm__A2 rows=2 t=33s
+[check] 9/20 check__B-Fe-O-Sm__A3 rows=2 t=38s
+[check] 10/20 check__H-O-Ti-V__A0 rows=2 t=41s
+[check] 11/20 check__B-Fe-O-Sm__A4 rows=2 t=48s
+[check] 12/20 check__H-O-Ti-V__A2 rows=2 t=54s
+[check] 13/20 check__H-O-Ti-V__A3 rows=2 t=54s
+[check] 14/20 check__H-O-Ti-V__A1 rows=2 t=57s
+[check] 15/20 check__Mo-O-Rb-S__A0 rows=2 t=65s
+[check] 16/20 check__H-O-Ti-V__A4 rows=2 t=66s
+[check] 17/20 check__Mo-O-Rb-S__A1 rows=2 t=66s
+[check] 18/20 check__Mo-O-Rb-S__A2 rows=2 t=68s
+[check] 19/20 check__Mo-O-Rb-S__A4 rows=2 t=76s
+[check] 20/20 check__Mo-O-Rb-S__A3 rows=2 t=81s
+check max absdiff by net: {'Roost-style': 0.0, 'SynthNN-style': 0.0} mean v06 recall {'Roost-style': 0.1258613445378151, 'SynthNN-style': 0.10175770308123247}
+inner jobs to run 1120
+done inner__B-Co-Nd-O__A3__Roost-style__default 623
+[inner] 1/1120 inner__B-Co-Nd-O__A3__Roost-style__default rows=240 t=623s
+done inner__B-Co-Nd-O__A1__Roost-style__default 645
+[inner] 2/1120 inner__B-Co-Nd-O__A1__Roost-style__default rows=240 t=645s
+done inner__B-Co-Nd-O__A0__Roost-style__default 657
+[inner] 3/1120 inner__B-Co-Nd-O__A0__Roost-style__default rows=240 t=657s
+done inner__B-Co-Nd-O__A2__Roost-style__default 671
+[inner] 4/1120 inner__B-Co-Nd-O__A2__Roost-style__default rows=240 t=671s

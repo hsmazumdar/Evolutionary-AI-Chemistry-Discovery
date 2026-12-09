@@ -1,0 +1,12 @@
+,value
+n_test,7085
+n_unseen,339
+binary,74
+ternary,162
+quaternary,103
+n_unseen_strict_pool,339
+systems_with_any,66
+systems_with_ge3,50
+splits_with_any,225
+n_systems,80
+n_splits,400

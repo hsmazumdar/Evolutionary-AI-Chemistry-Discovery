@@ -1,0 +1,4 @@
+R2 completeness (FINAL) 2026-11-27 10:34 IST
+expected 2000 test parts; present 2000; missing 0
+re-merge rows 2400 vs r2_test_per_split.csv 2400
+TPOOL recompute max|diff| vs V06 0.000e+00
